@@ -1,0 +1,25 @@
+# coffee-ai-webapp/warp.toml
+
+[service]
+name = "coffee-ai-webapp"
+type = "web"
+
+[build]
+runtime = "static"
+output_directory = "public"
+
+[deploy]
+port = 80
+health_check_path = "/health"
+
+[deploy.scaling]
+min_instances = 2
+max_instances = 5
+
+[deploy.resources]
+cpu = "0.25"
+memory = "256Mi"
+
+[deploy.cdn]
+enabled = true
+cache_static_assets = true

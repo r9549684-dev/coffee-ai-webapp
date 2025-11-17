@@ -1,0 +1,10 @@
+# coffee-ai-webapp/.gitignore
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+node_modules/
+.env
+.env.local

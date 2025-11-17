@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#8B4513">
+    <title>Coffee AI - Начни день с кофе</title>
+    
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/customer.css">
+    <link rel="stylesheet" href="css/barista.css">
+    <link rel="stylesheet" href="css/owner.css">
+</head>
+<body>
+    
+    <div id="loader" class="loader">
+        <div class="coffee-cup">☕</div>
+        <p>Загрузка...</p>
+    </div>
+
+    <div id="app" style="display: none;">
+        
+        <header class="header">
+            <div class="header-content">
+                <h1 id="greeting">Привет! ☕</h1>
+                <div class="header-actions">
+                    <div id="bonus-badge" class="bonus-badge">
+                        🎁 <span id="bonus-points">0</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div id="customer-view" class="view">
+            
+            <div class="quick-actions">
+                <button class="quick-btn" id="usual-order-btn">
+                    <span class="icon">⭐</span>
+                    <span class="label">Как обычно</span>
+                </button>
+                <button class="quick-btn" id="bonus-btn">
+                    <span class="icon">🎁</span>
+                    <span class="label">Бонусы</span>
+                </button>
+            </div>
+
+            <div id="categories" class="categories">
+                <button class="category-chip active" data-category="all">Все</button>
+            </div>
+
+            <div id="menu" class="menu"></div>
+
+            <div id="cart-bar" class="cart-bar" style="display: none;">
+                <div class="cart-info">
+                    <div class="cart-count"><span id="cart-count">0</span> позиций</div>
+                    <div class="cart-total"><span id="cart-total">0</span> ₽</div>
+                </div>
+                <button class="btn-primary" id="checkout-btn">Оформить заказ</button>
+            </div>
+        </div>
+
+        <div id="barista-view" class="view" style="display: none;">
+            <div class="section-title">
+                <h2>Очередь заказов</h2>
+                <span class="badge" id="queue-count">0</span>
+            </div>
+            <div id="order-queue" class="order-queue"></div>
+        </div>
+
+        <div id="owner-view" class="view" style="display: none;">
+            <div class="dashboard">
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <span class="metric-label">Выручка сегодня</span>
+                        <span class="metric-value" id="revenue-today">0 ₽</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-label">Заказов</span>
+                        <span class="metric-value" id="orders-today">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="bottom-nav">
+            <button class="nav-btn active" data-view="customer">
+                <span class="nav-icon">☕</span>
+                <span class="nav-label">Меню</span>
+            </button>
+            <button class="nav-btn" data-view="barista" id="barista-nav" style="display: none;">
+                <span class="nav-icon">👨‍🍳</span>
+                <span class="nav-label">Заказы</span>
+            </button>
+            <button class="nav-btn" data-view="owner" id="owner-nav" style="display: none;">
+                <span class="nav-icon">📊</span>
+                <span class="nav-label">Аналитика</span>
+            </button>
+        </nav>
+    </div>
+
+    <div id="consent-modal" class="modal">
+        <div class="modal-content consent-modal">
+            <div class="modal-header">
+                <h3>🔐 Согласие на обработку ПДн</h3>
+            </div>
+            <div class="modal-body">
+                <div id="consent-text" class="consent-text"></div>
+                <div class="consent-actions">
+                    <button id="consent-agree-btn" class="btn-primary">✅ Согласен</button>
+                    <button id="consent-decline-btn" class="btn-secondary">❌ Не согласен</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/customer.js"></script>
+    <script src="js/barista.js"></script>
+    <script src="js/owner.js"></script>
+    <script src="js/i18n.js"></script>
+</body>
+</html>

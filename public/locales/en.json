@@ -1,0 +1,21 @@
+{
+  "greeting": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening"
+  },
+  "menu": {
+    "title": "Menu",
+    "all": "All",
+    "empty": "No items found"
+  },
+  "cart": {
+    "items": "items",
+    "checkout": "Checkout",
+    "empty": "Cart is empty"
+  },
+  "order": {
+    "created": "Order created!",
+    "total": "Total"
+  }
+}

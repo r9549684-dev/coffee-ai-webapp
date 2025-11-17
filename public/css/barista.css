@@ -1,0 +1,55 @@
+/* coffee-ai-webapp/public/css/barista.css */
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+}
+
+.badge {
+    background: var(--primary);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.order-queue {
+    padding: 0 20px 120px;
+}
+
+.order-card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.order-age {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.order-items {
+    margin: 12px 0;
+}
+
+.order-item {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--bg);
+}
+
+.order-total {
+    margin-top: 12px;
+    font-size: 18px;
+    font-weight: 600;
+}
